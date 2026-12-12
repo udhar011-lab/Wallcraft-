@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">WallCraft</string>
+    <string name="studio_tagline">9:16 AI Wallpaper Art Director</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_showcase">Showcase</string>
+    <string name="nav_vault">Vault</string>
+
+    <string name="input_section_title">Describe Your Vision</string>
+    <string name="input_placeholder">Try Hindi, Hinglish, or English… e.g. "raat me barish aur ek akeli bike"</string>
+    <string name="input_helper_hint">Automatically framed in 9:16 with top 30% lockscreen clock space</string>
+    <string name="quick_ideas_label">Quick Prompts</string>
+    <string name="style_section_title">Art Direction Style</string>
+    <string name="camera_section_title">Camera Framing</string>
+    <string name="quote_wrap_label">Wrap output in quotes</string>
+
+    <string name="action_craft_prompt">Craft 9:16 Prompt</string>
+    <string name="action_crafting_prompt">Directing scene…</string>
+    <string name="action_render_wallpaper">Render 9:16 Wallpaper</string>
+    <string name="action_rendering_wallpaper">Searching vertical wallpapers…</string>
+    <string name="action_copy_prompt">Copy</string>
+    <string name="action_share_prompt">Share</string>
+    <string name="action_regenerate">Recraft</string>
+    <string name="action_preview_lockscreen">Lockscreen Preview</string>
+    <string name="action_apply_wallpaper">Set Wallpaper</string>
+    <string name="action_save_gallery">Download 9:16 JPG</string>
+    <string name="action_remix">Remix in Studio</string>
+
+    <string name="prompt_result_title">Engineered 9:16 Prompt</string>
+    <string name="badge_ratio">9:16 Full-Bleed</string>
+    <string name="badge_headspace">Top 30% Clock Space</string>
+    <string name="badge_clean">No Text • No Watermark</string>
+
+    <string name="render_hint">Finding real vertical photos via Openverse &amp; Wikimedia Commons</string>
+    <string name="showcase_header_title">Before → After Transformations</string>
+    <string name="showcase_header_subtitle">See how raw Hindi &amp; Hinglish ideas become cinema-grade 9:16 mobile lockscreens.</string>
+
+    <string name="vault_header_title">Prompt &amp; Art Vault</string>
+    <string name="vault_empty_title">Your Studio Vault is Empty</string>
+    <string name="vault_empty_subtitle">Craft a 9:16 prompt in Studio and it will automatically archive here for quick reuse and rendering.</string>
+
+    <string name="preview_clock_toggle">Lockscreen Clock</string>
+    <string name="preview_guide_toggle">30% Headspace Guide</string>
+    <string name="preview_headspace_label">LOCKSCREEN CLOCK &amp; NOTIFICATIONS ZONE (TOP 30%)</string>
+    <string name="apply_dialog_title">Apply 9:16 Wallpaper</string>
+    <string name="apply_home_screen">Home Screen</string>
+    <string name="apply_lock_screen">Lock Screen</string>
+    <string name="apply_both_screens">Home &amp; Lock Screens</string>
+
+    <string name="msg_prompt_copied">Engineered prompt copied to clipboard</string>
+    <string name="msg_saved_gallery">Saved to Photos / Pictures / WallCraft</string>
+    <string name="msg_wallpaper_applied">Wallpaper applied successfully</string>
+    <string name="msg_empty_input">Enter a wallpaper idea in Hindi, Hinglish, or English first.</string>
+</resources>

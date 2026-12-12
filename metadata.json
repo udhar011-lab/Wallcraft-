@@ -1,0 +1,6 @@
+{
+  "name": "WallCraft",
+  "description": "AI mobile wallpaper prompt engineer and 9:16 vertical lockscreen studio for Hindi, Hinglish, and English ideas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
